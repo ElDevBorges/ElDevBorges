@@ -2,15 +2,21 @@
 
 Desenvolvedor back-end focado em **Java e Spring Boot**, de São Gonçalo/RJ.
 Sou formado em Análise e Desenvolvimento de Sistemas (ADS), estou concluindo
-o curso técnico em Desenvolvimento de Sistemas e construo produtos reais
-enquanto busco minha primeira oportunidade formal como desenvolvedor júnior.
+o curso técnico em Desenvolvimento de Sistemas (Firjan SENAI, dez/2026) e
+construo produtos reais enquanto busco minha primeira oportunidade formal
+como desenvolvedor júnior.
+
+Uso IA para acelerar implementação, depuração e documentação, com engenharia
+de prompts, revisão, testes e validação antes de qualquer código ir para
+produção.
 
 ## O que eu construo
 
 - **[Pedilu](https://github.com/ElDevBorges/pedilu)** — plataforma de cardápio
-  digital e delivery para restaurantes, com pedidos pelo WhatsApp, pagamento
-  via Pix e 0% de comissão por pedido. Produto em produção em
-  [pedilu.com.br](https://pedilu.com.br).
+  digital e delivery para restaurantes, com pedidos estruturados pelo
+  WhatsApp e pagamento via Pix. Produto em produção em
+  [pedilu.com.br](https://pedilu.com.br). Sou o criador e respondo por
+  produto, desenvolvimento, suporte e onboarding de clientes.
 - **APIs REST em Java/Spring Boot** — autenticação com JWT e Spring Security,
   controle de acesso por chave, DTOs, validação e tratamento global de exceções.
 
@@ -19,7 +25,8 @@ enquanto busco minha primeira oportunidade formal como desenvolvedor júnior.
 - **Back-end:** Java, Spring Boot, Spring Security, Spring Data JPA, APIs REST
 - **Banco de dados:** PostgreSQL, MySQL, SQL (modelagem, JOINs, índices)
 - **Infra e ferramentas:** Docker, Docker Compose, Git/GitHub, Maven, Redis
-- **Front-end:** JavaScript, HTML, CSS
+- **Outras:** Python, JavaScript, HTML, CSS
+- **IA:** desenvolvimento assistido por IA e engenharia de prompts
 
 ## Projetos em destaque
 
@@ -31,6 +38,8 @@ enquanto busco minha primeira oportunidade formal como desenvolvedor júnior.
 
 ## Contato
 
-Aberto a oportunidades como desenvolvedor júnior (back-end Java ou full stack).
+Aberto a oportunidades CLT como desenvolvedor júnior com stack Java
+(back-end), analista de sistemas/suporte júnior e áreas correlatas de TI,
+presencial/híbrido no RJ e remoto.
 
 [LinkedIn](https://www.linkedin.com/in/luizfelipeborgesb) · [pedilu.com.br](https://pedilu.com.br)

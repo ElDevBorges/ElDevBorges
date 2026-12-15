@@ -1,8 +1,8 @@
 # Olá, eu sou o Luiz Felipe Borges 👋
 
 Desenvolvedor back-end focado em **Java e Spring Boot**, de São Gonçalo/RJ.
-Sou formado em Análise e Desenvolvimento de Sistemas (ADS), estou concluindo
-o curso técnico em Desenvolvimento de Sistemas (Firjan SENAI, dez/2026) e
+Sou formado em Análise e Desenvolvimento de Sistemas (ADS), sou técnico em Desenvolvimento de Sistemas
+(Firjan SENAI, concluído em dez/2026) e
 construo produtos reais enquanto busco minha primeira oportunidade formal
 como desenvolvedor júnior.
 

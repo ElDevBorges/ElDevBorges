@@ -31,6 +31,7 @@ produção.
 ## Projetos em destaque
 
 - [Pedilu — estudo de caso](https://github.com/ElDevBorges/pedilu)
+- [CodeQuest — estudo de caso](https://github.com/ElDevBorges/codequest) — plataforma de jornada guiada para carreiras em tecnologia: diagnóstico, trilha, mentoria e prática com desafios de lógica guiados e feedback explicativo. Código-fonte privado.
 - [API de Autenticação](https://github.com/ElDevBorges/API_autenticacao) —
   Spring Security + JWT, perfis de acesso, blacklist de tokens com Redis e Docker.
 - [Controle de Acesso](https://github.com/ElDevBorges/Controle-de-acesso) —
